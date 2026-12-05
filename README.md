@@ -1,66 +1,34 @@
 # Monash Prep Course
 
-A free, self-paced course that gets a VCE student ready for first-year engineering or computer science at Monash. It runs in the browser, saves progress, and has an optional AI tutor. There is no server and no account.
+A free, self-paced course that gets a VCE student ready for first-year engineering or computer science at Monash. It runs in the browser, saves your progress, and has an optional AI tutor. There is no account to make and nothing to install.
+
+**Open it here: <https://ed13s.github.io/Course/>**
 
 **It covers:** maths from Methods 1/2 up to the Specialist bridging topics, physics from Units 1/2 up to 3&4, and first-year previews (circuits, statics, Python, discrete maths, matrices, signals). About 40 lessons, roughly a 30-hour course.
 
 ## Quick start
 
-**For the parent or teacher (one-off, about 15 minutes):**
-
-1. Upload this folder to a GitHub repository and turn on GitHub Pages (see section 1).
-2. Optional: get an OpenRouter API key for the AI tutor (section 2).
-3. Have the student sit the two starting-point tests (section 3).
-4. Get a personal plan made, by the course's AI tutor or an AI of your choice (section 4).
-
-**For the student, every day:**
-
-1. Open the course link. Do the lesson under "Next up".
-2. Read each step, try the Quick check, then take the quiz at the end.
-3. Stuck? Ask the AI tutor, or press **Explain this more simply**.
-4. Aim for 30–45 minutes, 5 days a week.
+1. Open the [course](https://ed13s.github.io/Course/).
+2. Optional: sit the two starting-point tests, [Part 1](https://ed13s.github.io/Course/test.html) and [Part 2](https://ed13s.github.io/Course/test2.html), so the course knows where to focus.
+3. Optional: add a free OpenRouter key in **Settings** to switch on the AI tutor (section 1).
+4. Every day: do the lesson under **Next up**, try each Quick check, then take the quiz. Aim for 30 to 45 minutes, 5 days a week. Stuck? Ask the AI tutor or press **Explain this more simply**.
 
 ## Contents
 
-1. [Put it online](#1-put-it-online-github-pages)
-2. [Using the course](#2-using-the-course)
-3. [Starting-point tests](#3-starting-point-tests)
-4. [Getting a personal plan made](#4-getting-a-personal-plan-made)
-5. [Lesson IDs](#5-lesson-ids)
-6. [Privacy](#6-privacy)
-7. [Troubleshooting and FAQ](#7-troubleshooting-and-faq)
+1. [Using the course](#1-using-the-course)
+2. [Starting-point tests](#2-starting-point-tests)
+3. [Getting a personal plan made](#3-getting-a-personal-plan-made)
+4. [Lesson IDs](#4-lesson-ids)
+5. [Privacy](#5-privacy)
+6. [Troubleshooting and FAQ](#6-troubleshooting-and-faq)
 
-## What is in the folder
-
-| File | What it is |
-|---|---|
-| `index.html` | The course: lessons, quizzes, module tests, final exam, AI tutor |
-| `course.js` | All lesson and quiz content |
-| `test.html` | Starting-point test, Part 1 (sections A–F) |
-| `test2.html` | Starting-point test, Part 2 (sections G–L). A separate test, not an add-on |
-| `plan-prompt.txt` | A ready-made prompt to paste into any AI to get a plan |
-| `img/` | Lesson diagrams |
-
-A personal plan file (for example `student-plan.json`) is **not** part of this folder. See section 4.
-
-## 1. Put it online (GitHub Pages)
-
-1. Create a GitHub repository and upload the contents of this folder, so `index.html` is at the top level.
-2. In the repository go to **Settings → Pages**, choose the main branch and the root folder, and save.
-3. After a minute the course is live at `https://<your-username>.github.io/<repo-name>/`.
-4. To update later, upload the new files over the old ones. Keep the **same address** so saved progress carries over.
-
-The tests are at `.../test.html` and `.../test2.html`, and the course links to both.
-
-Do not put a student's name, results or API key in the repository. It is public.
-
-## 2. Using the course
+## 1. Using the course
 
 - **Lessons** are in the left column, grouped into modules. Each lesson is a series of steps, simple first and then deeper: Level 1 foundation, Level 2 core, Level 3 stretch (more than you need). Common mistakes appear inside the steps.
 - **Quick checks** in each step reveal an answer when clicked.
 - **Working space:** every step and quiz question has an optional drawing box with a pen, an eraser, four colours, three line thicknesses, undo, clear, a grid, **＋ More space** (adds more room, up to six times) and **Pen only** (so a finger can scroll the page while a stylus draws). It is scratch only. It is not marked or saved, and it clears when you leave the lesson.
 - **Quizzes** end each lesson, and scores show as percentages. A **module test** follows each module, and a **final exam** covers everything.
-- **⚡ Today's practice** (button in the left column) is a daily 8–10 question mix. It starts with questions he got wrong earlier, then topics due for review 3, 7, 14 and 30 days after he passed them, then a few from lessons already done. A correct answer removes a mistake from his list and moves that topic to its next review, so what he learns is revisited before it fades. Lessons he had already finished before this feature existed start their review clock on the day it first loads.
+- **⚡ Today's practice** (button in the left column) is a daily 8–10 question mix. It starts with questions you got wrong earlier, then topics due for review 3, 7, 14 and 30 days after you passed them, then a few from lessons already done. A correct answer removes a mistake from his list and moves that topic to its next review, so what you learn is revisited before it fades. Lessons finished before this feature existed start their review clock on the day it first loads.
 - **Mistakes tab:** common errors. **Formulas tab:** a formula sheet.
 - **Progress report** shows everything the AI tutor knows about the student.
 - **Starting quiz:** a built-in 30-minute quiz that marks each lesson green (likely known) or red (focus here). Use it if no plan has been made.
@@ -81,16 +49,16 @@ The key is stored only in that browser and sent only to openrouter.ai. When the 
 
 The course can rewrite and extend itself for one student. It needs the OpenRouter key.
 
-- **✨ Rewrite this lesson for me** (top of every lesson): the tutor rewrites the lesson in his terms, using his plan, strengths, links to what he knows and the mistakes he has made on that topic. It keeps the same topic and the same standard. It also adds quiz questions aimed at his mistakes. **↩ Show original** switches back at any time.
-- **✨ Build me a lesson** (left column and home page): the tutor writes a brand-new lesson with its own quiz from his biggest gap, or on any topic you type. It appears under **✨ My lessons**.
-- **Auto-personalise** (Settings): when switched on, lessons from his plan (🎯 focus, 📌 core, 🆕 new) are rewritten automatically the first time he opens them. This uses credits and takes about a minute per lesson, so it is off by default.
+- **✨ Rewrite this lesson for me** (top of every lesson): the tutor rewrites the lesson in your terms, using your plan, strengths, links to what you know and the mistakes you have made on that topic. It keeps the same topic and the same standard. It also adds quiz questions aimed at your mistakes. **↩ Show original** switches back at any time.
+- **✨ Build me a lesson** (left column and home page): the tutor writes a brand-new lesson with its own quiz from your biggest gap, or on any topic you type. It appears under **✨ My lessons**.
+- **Auto-personalise** (Settings): when switched on, lessons from your plan (🎯 focus, 📌 core, 🆕 new) are rewritten automatically the first time you open them. This uses credits and takes about a minute per lesson, so it is off by default.
 - Everything is saved in the browser and included in **Export progress**.
 
 AI-written lessons can contain mistakes. The original lessons are checked, so the tutor's versions are best treated as a second explanation. If something looks wrong, ask the tutor or a teacher, and use **Show original**.
 
-**Layout.** The **🏠 Today** page shows the next lesson, today's practice, where he left off, and the roadmap. On a phone the course is one column and the tutor opens from the **🤖 Tutor** button.
+**Layout.** The **🏠 Today** page shows the next lesson, today's practice, where you left off, and the roadmap. On a phone the course is one column and the tutor opens from the **🤖 Tutor** button.
 
-## 3. Starting-point tests
+## 2. Starting-point tests
 
 These find out what the student already knows. They are separate from the course. They are not pass-or-fail.
 
@@ -107,18 +75,18 @@ These find out what the student already knows. They are separate from the course
 - Progress saves automatically, so the test can be done over several sittings.
 - At the end: **Copy my results**, and download the section images (one picture per section).
 
-## 4. Getting a personal plan made
+## 3. Getting a personal plan made
 
-A plan turns the generic course into one for a specific student. It adds a badge to every lesson, a "why this matters" note, a recommended order, a roadmap with phases, links to what he already knows, and instructions for the AI tutor.
+A plan turns the generic course into one for a specific student. It adds a badge to every lesson, a "why this matters" note, a recommended order, a roadmap with phases, links to what you already know, and instructions for the AI tutor.
 
 There are two ways to get one. Use whichever suits you.
 
 ### Way A: let the course's AI tutor make it (easiest)
 
 1. The student sits Part 1 and/or Part 2 **in the same browser** as the course. At the end of each test, the **➡️ Go to the course** button opens it.
-2. In the course, add the OpenRouter key in **Settings** (section 2).
+2. In the course, add the OpenRouter key in **Settings** (section 1).
 3. In the left column press **🤖 Make my plan with the AI tutor**.
-4. Add any extra notes (topics he missed, grades, what helps him learn) and press **Make my plan**.
+4. Add any extra notes (topics you missed, grades, what helps you learn) and press **Make my plan**.
 5. After about a minute the plan loads and the badges, roadmap and "Next up" box appear. Press **Remake my plan** later to update it.
 
 The course reads the saved test answers, "Not learned yet" ticks and timings itself. If the tests were done on another device, paste the copied results into the box instead.
@@ -130,7 +98,7 @@ A free model cannot see handwriting, and smaller models can mark less reliably. 
 Any chatbot works (ChatGPT, Claude, Gemini or another). An AI that can read images can also use the handwriting.
 
 1. The student sits the tests. At the end of each: **Copy my results**, and download the section images.
-2. Open `plan-prompt.txt` in this folder and paste all of it into the AI. It already lists every lesson and the exact plan format.
+2. Open [`plan-prompt.txt`](https://github.com/Ed13S/Course/blob/main/plan-prompt.txt) and paste all of it into the AI. It lists every lesson and the exact plan format.
 3. Fill in the "things the tests cannot show" line, paste the copied results, and attach the images if the AI can read them.
 4. The AI replies with JSON. Save it as `student-plan.json` (a plain text file with that name).
 5. In the course open **Settings → Import plan file** and choose it.
@@ -153,7 +121,7 @@ A plan is a JSON file. Only `status` is required. All other fields are optional.
   "order": ["cl", "f1", "tr", "chain"],
   "status": { "f1": "skim", "tr": "focus", "mo": "new", "cx": "core", "py": "untested", "th": "optional" },
   "why": { "tr": "Short note shown at the top of that lesson." },
-  "bridge": { "cx": "How this lesson links to something he already knows." },
+  "bridge": { "cx": "How this lesson links to something you already know." },
   "phases": [
     { "name": "Phase 1 · Now to exams", "ids": ["cl", "tr"], "note": "Light work." }
   ]
@@ -165,7 +133,7 @@ A plan is a JSON file. Only `status` is required. All other fields are optional.
 | `skim` | ⏩ | Already knows it. A "go straight to the quiz" button appears |
 | `focus` | 🎯 | Needs real work |
 | `core` | 📌 | Do properly |
-| `new` | 🆕 | Not yet taught to him, so taught from scratch |
+| `new` | 🆕 | Not yet taught to you, so taught from scratch |
 | `untested` | ❓ | Not tested yet |
 | `optional` | ◌ | Not essential |
 
@@ -175,7 +143,7 @@ A plan is a JSON file. Only `status` is required. All other fields are optional.
 
 When the student does more work or sits another test, press **Remake my plan** in the course, or give the new results to an AI and re-import the file. A new plan replaces the old one. Completed lessons and scores are not affected.
 
-## 5. Lesson IDs
+## 4. Lesson IDs
 
 Use these short codes in plan files.
 
@@ -264,14 +232,14 @@ Use these short codes in plan files.
 | `sq` | Sequences, series and proof |
 | `sg` | Signals, filters and Fourier |
 
-## 6. Privacy
+## 5. Privacy
 
-- A plan file has the student's name and results in it. Keep it out of the repository. Import it through Settings, which stores it only in that browser.
+- A plan file has the student's name and results in it. Do not post it anywhere public. Import it through Settings, which stores it only in that browser.
 - Progress, plan, API key and chat live in the browser (localStorage). They are not shared with anyone, except what is sent to OpenRouter when the tutor is used.
 - Clearing browser data erases progress. Export a backup regularly.
 - Tests also save in the browser. Making a plan sends the results to OpenRouter (Way A) or to whichever AI you paste them into (Way B), so do that only if you are comfortable with it.
 
-## 7. Troubleshooting and FAQ
+## 6. Troubleshooting and FAQ
 
 **Maths shows as `$...$`.** The maths library loads from the internet. Check the connection.
 
@@ -283,15 +251,15 @@ Use these short codes in plan files.
 
 **A test will not save.** The browser is blocking storage, for example in a private window. Use a normal window.
 
-**Does he need to redo anything after an update?** No. Upload the new files to the same address and his progress stays. A plan only adds badges and notes.
+**Do I need to redo anything after the course is updated?** No. Open the same address and your progress stays. A plan only adds badges and notes.
 
-**Does he have to do both tests?** No. Part 1 alone gives a rough picture. Part 2 covers what Part 1 did not reach.
+**Do I have to do both tests?** No. Part 1 alone gives a rough picture. Part 2 covers what Part 1 did not reach.
 
-**What if he was away for a lot of the content?** Say so in the notes box (or in the prompt) when you ask for the plan. Blank answers and "Not learned yet" ticks are then treated as new content, not low ability.
+**What if I was away for a lot of the content?** Say so in the notes box (or in the prompt) when you ask for the plan. Blank answers and "Not learned yet" ticks are then treated as new content, not low ability.
 
 **Themes.** The course opens in a dark theme. The **🌓** button in the top bar cycles Dark, Black (the darkest, good for OLED screens) and Light, and remembers the choice. The drawing boxes follow the theme, with light ink on dark. The tests always stay light.
 
-**Can I change the content?** Lessons and quizzes are in `course.js`. Keep a backup of the original before editing.
+
 
 ## Teach-before-test
 Every lesson now opens with a "Words and ideas you need first" step and ends with worked-example steps that cover each quiz question style. If a quiz question still assumes something you have not learned, press **🆘 I don't know this yet: teach me** under it and the AI tutor teaches it from zero.
@@ -302,10 +270,11 @@ Open **Make my plan with the AI tutor** and use **📎 Upload test results**. Pi
 ## Two ways to make a personal plan
 **A. Any AI chat (no key needed).** Do the tests, press *Download a backup file* at the end of each (optionally also download the working images). In the course press **Make my plan → Copy the plan prompt**, paste it into ChatGPT, Claude, Gemini or similar, attach the backup file(s) (and the images if the AI reads pictures), then paste the AI's reply into **Load my plan**.
 **B. Let the course do it (needs a free OpenRouter key in Settings).** Press **Make my plan**; upload the backup files if the tests were done on another device.
-Either way the plan sets lesson badges, order and roadmap and tells the tutor and rewrites to treat him as a complete beginner. **Without a key, every AI button is hidden**, so nothing looks broken; the rest of the course works fully.
+Either way the plan sets lesson badges, order and roadmap and tells the tutor and rewrites to treat you as a complete beginner. **Without a key, every AI button is hidden**, so nothing looks broken; the rest of the course works fully.
 
 ## Edited explanations: highlighted, with a choice
 When the tutor rewrites a lesson or a single step, the edited text is highlighted (amber bar and "✏️ edited for you"). Use **Version** (whole lesson) or **Explanation** (one step) to switch between the original and each edit. Any tutor reply has **📌 Use this as the explanation for my current step**.
 
-## Loading screen and auto-update
-While the AI is writing, a mini maths game and fun facts keep the student busy, and it closes when the work is done. For site updates, `tools/update.sh begin` shows everyone a "being updated" screen (it cannot be closed); `tools/update.sh end` pushes the new version and open pages reload by themselves. Progress is kept in the browser. (GitHub Pages can take a minute or two to publish.)
+## Licence
+
+All rights reserved. You may use this through the link above, or open an unmodified copy on your own device for personal use. You may not copy, modify, host or redistribute it. Suggestions are welcome: [open an issue](https://github.com/Ed13S/Course/issues). Full terms in [LICENSE](LICENSE).
